@@ -12,6 +12,41 @@ A pet parent with hectic lifestyle often struggles to maintain a regular and con
 <html>
 <body>
 
+<html>
+<body>
+<!--StartFragment-->
+
+
+
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
+
+
+| SL.NO | Questions | Answer | Objective | Function | Constraints |
+|-------|-----------|--------|-----------|----------|-------------|
+| 1.|    Which pet should the bot feed | Dog , Cat | Yes |      |     |
+| 2.| At what time intervals the food should be dispensed | Customizable |      | Yes |     |
+| 3.|
+| 4.|
+| 5.|
+| 6.|
+| 7.|
+| 8.|
+| 9.|
+| 10.|
+| 11.|
+| 12.|
+| 13.|
+| 14.|
+| 15.|
+| 16.|
+| 17.|
+| 18.|
+| 19.|
+| 20.|
+
 
 
 
