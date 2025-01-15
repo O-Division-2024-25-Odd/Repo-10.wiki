@@ -48,5 +48,54 @@ A pet parent with hectic lifestyle often struggles to maintain a regular and con
 | 20.|Should the machine be pet friendly? | Yes | Yes | | |
 
 
+Identifying client's objectives
+
+|  Sl.no  | Objectives  |
+|---------|-------------|
+|   1     | Fully automatic bot |
+|  2      | Easy to use     |
+|  3     |  Portable   |
+|  4     |  User Interface Using Software | 
+|  5     |  Pet Friendly |
+|  6     |  Powered directly by Power supply |
+
+Problem definition version 1: DEFINITION 1 (OBJECTIVE):An automatic pet feeder which is user and pet friendly, uniquely designed with user interface through software which is aesthetic and hygienic to use. The dispensing time interval and quantity of food and water can be customized.The bot comes with an air tight compartment for food and water with automatic feeding instructions which can be customized according to pet needs. It runs on quiet operation making sure to not disturb the surroundings and has a anti-slip base. The bowl is detachable for the ease of use. --
 
 
+
+Identifying Constraints
+
+|  Sl.no  |  Constraints  |
+|---------|---------------|
+|  1  | Budget of Rs. 5000 |
+| 2  |  Dimensions of 1.5 ft x 1.5 ft x 1.5 ft  |
+|  3  | Storage Capacity of 3 KG   |
+
+
+Problem definition version 2 : 
+DEFINITION 2 (OBJECTIVE AND CONSTRAINT):An automatic pet feeder which is user and pet friendly, uniquely designed with user interface through software which is aesthetic and hygienic to use. The dispensing time interval and quantity of food and water can be customized.The bot comes with an air tight compartment for food and water with automatic feeding instructions which can be customized according to pet needs.It runs on quiet operation making sure to not disturb the surroundings and has a anti-slip base. The bowl is detachable for the ease of use. It can store up to 3 kilograms of food. Its dimensions are 1.5ft*1.5ft*1.5ft made with pet friendly material costing around Rs.5000. It is made with acrylic sheet. It also comes with 1 year of warranty.
+
+ Establishing the Functions
+
+|  Sl.no  |  Functions  |  
+|---------|-------------|
+|  1  | Customizable bot with respect to time intervals  |
+|  2  |  The Bot Should give alerts by beep by display in LCD and audio  |
+|  3  |  Food level Indication  through sensors  |
+| 4  |   Time tracking for ease of handling    | 
+Problem Definition version 3 : <html>
+<body>
+DEFINITION 3 ( OBJECTIVE,CONSTRAINTS AND FUNCTIONS):An automatic pet feeder which is user and pet friendly, uniquely designed with user interface through software which is aesthetic and hygienic to use. The dispensing time interval and quantity of food and water can be customized.The bot comes with an air tight compartment for food and water with automatic feeding instructions which can be customized according to pet needs.It runs on quiet operation making sure to not disturb the surroundings and has a anti-slip base. The bowl is detachable for the ease of use. It can store up to 3 kilograms of food. Its dimensions are 1.5ft*1.5ft*1.5ft made with pet friendly material costing around Rs.5000. It is made with acrylic sheet and has 1 year warranty. The bot comes with an air tight compartment for food and water with automatic feeding instructions which can be customized according to pet needs. It has food and water level indications along with food feed control mechanisms.
+
+
+
+
+
+
+
+
+
+
+<!--EndFragment-->
+</body>
+</html>
