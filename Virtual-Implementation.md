@@ -21,4 +21,36 @@
 
 3D Sketches
 
+![image](https://github.com/user-attachments/assets/35f8d96b-502e-4796-b68b-bdf28cfc97dc)
+
+
+![image](https://github.com/user-attachments/assets/fc6fa4a8-efc3-4167-a510-a4c2a6b82760)
+
+
+![image](https://github.com/user-attachments/assets/8da375bd-3b3b-4620-a9d4-d815de197692)
+
+
+![image](https://github.com/user-attachments/assets/8d0ba104-cafb-4058-9aea-17df95d40212)
+
+
+![image](https://github.com/user-attachments/assets/de89834b-979d-4534-bfde-3d7c3962784e)
+
+
+![image](https://github.com/user-attachments/assets/023b8684-58d5-42b1-9efa-abb855d75b1f)
+
+
+![image](https://github.com/user-attachments/assets/90f7b1f3-deea-4ba2-a4a2-f82dba59b3bd)
+
+
+![WhatsApp Image 2025-01-16 at 12 21 40_d153e10e](https://github.com/user-attachments/assets/6859d9a9-d4c4-4339-b208-dad6009f6d52)
+
+
+Bill Of Materials 
+
+
+![image](https://github.com/user-attachments/assets/ed5ff943-16a2-4d28-953e-0e0648b20870)
+
+
+
+
 
